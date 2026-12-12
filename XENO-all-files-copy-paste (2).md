@@ -1,7 +1,3 @@
-# XENO Media Player - সব ফাইল (কপি-পেস্ট)
-এই ফাইলটা repo-তে থাকলে GitHub Actions বিল্ডের সময় নিজে থেকে সব ফাইল বানিয়ে নেয়। মোট 42 টা ফাইল।
-## ফাইলের তালিকা
-```
 .github/workflows/build.yml
 .gitignore
 README.md
